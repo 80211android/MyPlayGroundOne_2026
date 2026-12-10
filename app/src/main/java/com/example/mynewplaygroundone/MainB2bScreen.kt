@@ -78,7 +78,7 @@ private enum class B2bTab(val label: String) {
 }
 
 private val defaultPromos = listOf(
-    B2bPromo("Frozen kids meals", "Buy products such as Macaroni and Cheese", R.drawable.placeholder_4_3),
+    B2bPromo("Frozen kids meals", "Buy products such as Macaroni and Cheese", R.drawable.enchiladas_ic),
     B2bPromo("Office snacks", "Stock up on breakfast and pantry staples", R.drawable.strawberry_pie_1),
     B2bPromo("Breakroom drinks", "Juice, water and coffee for the team", R.drawable.juice),
 )
@@ -160,14 +160,14 @@ private fun B2bHeader(
             .statusBarsPadding()
             .padding(horizontal = 16.dp),
     ) {
-        // Sign In | logo | cart
+        // Sign Up | logo | cart
         Box(
             modifier = Modifier
                 .fillMaxWidth()
                 .height(60.dp),
         ) {
             Text(
-                text = "Sign In",
+                text = "Sign Up",
                 color = Color.White,
                 fontSize = 17.sp,
                 modifier = Modifier
