@@ -1,5 +1,6 @@
 package com.example.mynewplaygroundone
 
+import android.util.Log
 import androidx.annotation.DrawableRes
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
@@ -136,7 +137,15 @@ fun MainB2bScreen(
             verticalArrangement = Arrangement.spacedBy(20.dp),
         ) {
             item { PromoCarousel(promos = promos, onSeeAllClick = onPromoSeeAllClick) }
-            item { DealsBanner(text = "Black Friday Deals", onClick = onDealsClick) }
+            item {
+                DealsBanner(
+                    text = "Black Friday Deals",
+                    onClick = {
+                        Log.d("MainB2bScreen", "Black Fridday button clicked")
+                        onDealsClick()
+                    },
+                )
+            }
         }
     }
 }
